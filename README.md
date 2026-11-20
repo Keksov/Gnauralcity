@@ -20,7 +20,8 @@ the KKMindWave workspace — it is configuration over the shared kit, not code o
   GCY5.3: `SpectrumCore/scripts/bundle-worker.ps1` fills it in every host of `hosts.json`; only its
   `manifest.json` is tracked), else the neighbouring `SpectrumCore/build`.
 - `server/app.cfg`, `AppCore.ini`, `AppCore.ico` — AppCore WebView2 launch: ports 3310 (server) and
-  9010 (quasar dev), window title "Gnauralcity", a draft icon.
+  9010 (quasar dev), window title "Gnauralcity", the icon (headphones with a wave, drawn by
+  `server/make-icon.ps1`; stamp a changed icon into `AppMain.exe` — see the script's header).
 
 Install and launch, from the workspace root (the bootstrap does the first two for every host of
 `hosts.json`; the launcher sync there copies only the files the host does not have yet, `-MissingOnly`):
