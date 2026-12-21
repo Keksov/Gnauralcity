@@ -72,6 +72,8 @@ server = startHostServer({
   // 0 by default: no idle timeout — a finite one leaves zombie ws sockets (F-0026); see HK_IDLE_TIMEOUT_SEC above.
   idleTimeout: SERVER_IDLE_TIMEOUT_SEC,
   publicDir: join(hostDir, "public"),
+  // The skeleton's event-loop stall trap (`loop-stall.log`) — next to the component's diagnostics logs (LRL-D11).
+  diagnosticsDir: join(hostDir, "var"),
   admin: {
     uiDir: resolve(hostDir, "..", "ui"),
     restart: { cwd: hostDir, entry: "server.ts" },
